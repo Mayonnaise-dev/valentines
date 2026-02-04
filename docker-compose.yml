@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  arnoldhubsurf_webpanel:
+    container_name: valentines
+    build:
+      context: .
+    restart: unless-stopped
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
